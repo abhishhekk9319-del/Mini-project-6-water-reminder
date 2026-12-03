@@ -1,4 +1,4 @@
-# 💧 Water Reminder
+# 💧 Mini project 6 water reminder
 💧 A Python-based Water Reminder that reminds users to drink water at regular intervals, helping them stay hydrated and maintain a healthy daily routine.
 
 ## 📌 About
